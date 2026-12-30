@@ -1,0 +1,26 @@
+
+.back-to-project-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 18px;
+    margin-bottom: 20px;
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.back-to-project-btn:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+.back-to-project-btn:active {
+    transform: translateY(0);
+}
